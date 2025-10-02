@@ -1,0 +1,364 @@
+/* styles.css */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f1f5f9;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.main-title {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+    font-size: 2.5em;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 10px;
+}
+
+/* --- HomePage Styles --- */
+.home-page-box {
+    background-color: #fff;
+    padding: 40px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.page-heading {
+    color: #1e3a8a;
+    margin-bottom: 20px;
+}
+
+.link-group {
+    margin-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+
+.nav-button {
+    padding: 10px 20px;
+    text-decoration: none;
+    color: white;
+    border-radius: 6px;
+    transition: all 0.2s;
+    font-weight: 600;
+}
+
+.nav-button:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+}
+
+.static-link { background-color: #3b82f6; } /* Синій */
+.dynamic-link { background-color: #f59e0b; } /* Помаранчевий */
+.nested-link { background-color: #4f46e5; } /* Фіолетовий */
+
+/* --- Dashboard Layout Styles (Без змін) --- */
+.dashboard-layout {
+    display: flex;
+    min-height: 500px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+}
+
+.dashboard-nav {
+    width: 250px;
+    background-color: #1f2937;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    color: white;
+}
+
+.nav-title {
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #374151;
+}
+
+.nav-link {
+    padding: 10px 15px;
+    margin-bottom: 5px;
+    text-decoration: none;
+    color: white;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+.nav-link:hover {
+    background-color: #4f46e5;
+}
+
+.dashboard-content {
+    flex-grow: 1;
+    padding: 30px;
+}
+
+.content-heading {
+    color: #4b5563;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #e5e7eb;
+    padding-bottom: 10px;
+}
+
+.default-content {
+    padding: 20px;
+    border: 1px dashed #9ca3af;
+    color: #6b7280;
+    border-radius: 6px;
+    font-style: italic;
+}
+
+/* --- Child Component General Styles --- */
+.content-box {
+    padding: 25px;
+    border-radius: 6px;
+    border-left-width: 5px;
+    border-left-style: solid;
+    margin-bottom: 15px;
+}
+
+.content-title {
+    color: #1f2937;
+    margin-bottom: 10px;
+}
+
+.path-info {
+    margin-top: 15px;
+    font-size: 0.8em;
+    color: #6b7280;
+    padding-top: 10px;
+    border-top: 1px dashed #ccc;
+}
+
+/* --- Specific Box Styles --- */
+.profile-box {
+    background-color: #eff6ff;
+    border-color: #3b82f6; /* Синій */
+}
+
+.settings-box {
+    background-color: #ecfdf5;
+    border-color: #10b981; /* Зелений */
+}
+
+.about-box {
+    background-color: #f0fdf4;
+    border-color: #4ade80; /* Світло-зелений */
+}
+
+.user-profile-box {
+    background-color: #fff7ed;
+    border-color: #fbbf24; /* Жовтий */
+}
+
+.user-details {
+    padding: 10px;
+    border: 1px solid #fed7aa;
+    border-radius: 4px;
+    background-color: #fffbe6;
+}
+
+/* --- Error 404 --- */
+.error-404 {
+    text-align: center;
+    padding: 50px;
+    font-size: 1.5em;
+    color: #dc2626;
+    background-color: #fee2e2;
+    border-radius: 8px;
+}
+
+/* ================================================= */
+/* --- СТИЛІ ДЛЯ ЗАВДАННЯ "ВКЛАДЕНИЙ ПРОФІЛЬ" --- */
+/* ================================================= */
+
+.profile-layout {
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.profile-header {
+    font-size: 1.8em;
+    color: #4f46e5; /* Фіолетовий */
+    margin-bottom: 10px;
+}
+
+.profile-info {
+    margin-bottom: 20px;
+    color: #6b7280;
+    font-style: italic;
+}
+
+.profile-tabs {
+    display: flex;
+    border-bottom: 2px solid #e5e7eb;
+    margin-bottom: 20px;
+}
+
+.tab-link {
+    padding: 10px 15px;
+    margin-right: 5px;
+    text-decoration: none;
+    color: #4b5563;
+    font-weight: 600;
+    border-bottom: 3px solid transparent;
+    transition: all 0.2s;
+}
+
+.tab-link:hover {
+    color: #4f46e5;
+    border-bottom-color: #c4b5fd;
+}
+
+/* Стилі для активної вкладки (потрібно додати логіку в JSX) */
+/* .tab-link.active {
+    color: #4f46e5;
+    border-bottom-color: #4f46e5;
+} */
+
+.profile-content-area {
+    padding: 15px 0;
+}
+
+/* Стилі для вмісту вкладок */
+.tab-box {
+    padding: 20px;
+    border-radius: 6px;
+    border: 1px solid #eee;
+}
+
+.posts-box {
+    background-color: #f0f9ff;
+    border-color: #93c5fd;
+}
+
+.comments-box {
+    background-color: #fef2f2;
+    border-color: #f87171;
+}
+
+.profile-default {
+    padding: 30px;
+    text-align: center;
+    color: #aaa;
+    border: 2px dashed #ccc;
+    border-radius: 8px;
+}
+
+/* ================================================= */
+/* --- СТИЛІ ДЛЯ ЗАВДАННЯ "КАРТКА ПРОДУКТУ" --- */
+/* ================================================= */
+
+.product-container {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.product-main-title {
+    font-size: 2em;
+    color: #059669; /* Зелений */
+    margin-bottom: 5px;
+}
+
+.product-price {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #b91c1c; /* Червоний */
+    margin-bottom: 20px;
+    border-bottom: 1px dashed #ddd;
+    padding-bottom: 15px;
+}
+
+/* Навігація вкладками */
+.product-tabs {
+    display: flex;
+    border-bottom: 2px solid #e5e7eb;
+    margin-bottom: 20px;
+}
+
+.product-tabs .tab-link {
+    padding: 10px 15px;
+    margin-right: 5px;
+    text-decoration: none;
+    color: #4b5563;
+    font-weight: 600;
+    border-bottom: 3px solid transparent;
+    transition: all 0.2s;
+}
+
+.product-tabs .tab-link:hover {
+    color: #059669; /* Зелений */
+    border-bottom-color: #34d399;
+}
+
+/* Область вмісту (Outlet) */
+.product-content-area {
+    padding: 15px 0;
+}
+
+.tab-content {
+    border: 1px solid #e5e7eb;
+    padding: 20px;
+    border-radius: 6px;
+}
+
+.tab-content-title {
+    font-size: 1.3em;
+    color: #1f2937;
+    margin-bottom: 15px;
+}
+
+/* Стилі для відгуків */
+.reviews-content {
+    background-color: #f0fdfa;
+}
+
+.review-list {
+    list-style: none;
+    padding: 0;
+}
+
+.review-item {
+    padding: 10px;
+    margin-bottom: 8px;
+    border-left: 3px solid #059669;
+    background-color: #fff;
+}
+
+/* Стиль для помилки 404 у компоненті */
+.error-box {
+    background-color: #fee2e2;
+    border: 1px solid #fca5a5;
+    padding: 30px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.error-title {
+    color: #b91c1c;
+    font-size: 1.8em;
+    margin-bottom: 10px;
+}
+
+.error-message {
+    color: #dc2626;
+}
